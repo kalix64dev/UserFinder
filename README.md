@@ -39,6 +39,14 @@ cd UserFinder
 bash UserFinder.sh
 ```
 
+### Rust version (optional)
+```
+cd /workspace/userfinder-rs
+. /usr/local/cargo/env
+cargo build --release
+./target/release/userfinder-rs
+```
+
 ## Find Me 
 [![Github](https://img.shields.io/badge/TELEGRAM-MishaKorzhik-orange?style=for-the-badge&logo=telegram)](https://t.me/ubp2q)
 [![Github](https://img.shields.io/badge/GitHub-MishaKorzhik-yellow?style=for-the-badge&logo=github)](https://github.com/mishakorzik)
